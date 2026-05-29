@@ -1,0 +1,43 @@
+.ENCABEZADO{
+    background-color: #db8787;
+    width: 1400px;
+   
+    display: flex;
+    flex-wrap: wrap-reverse;
+} 
+
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.Menu{
+    list-style-type: none;
+    
+}
+nav li a{
+     text-decoration: none;
+     border: 3px  solid rgb(204, 64, 146);
+    background-color:#d083f3;
+    color: #000000;
+    padding: 20px;
+    display: block;
+    width: 150px;
+    text-align: center;
+    border-radius: 10px;
+    
+}
+nav{
+    width: 1400px;
+    margin: auto;
+
+}
+nav ul li{
+    float: left;
+}
+nav li a:hover{
+    background-color: #ad32e6;
+}
+body{
+    background-color: rgb(230, 187, 224);
+}
